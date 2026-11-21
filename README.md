@@ -1,14 +1,14 @@
-<h1 align="center"> Hi👋, I'm Alan!</h1>
+<h1 align="center"> Hello, I'm Alan!</h1>
 
 🎓 Computer Science student at UC San Diego  
 💻 Interested in Fullstack/Backend Software Engineering, Design, AI/ML, and entrepreneurship  
-🚀 Passionate about building scalable backend systems that communicate and work together efficiently
+🚀 Passionate about designing and building scalable software products and systems that will blow your socks off!
 
 🔧 Tech Stack
-- Languages: Python, TypeScript/JavaScript, Java
-- Frameworks: Express/Node.js, REST, React, Flask, MCP
-- Tools: Git, Docker, Unix
-- Interests: Distributed backend systems, AI agents, Deep/ML models, data-driven products
+- Languages: TypeScript/JavaScript, Python, C/C++
+- Frameworks: IBM Enterprise Design Thinking, Express/Node.js, REST API, React, Flask, MCP
+- Tools: Claude, Git, Claude, Docker, Claude, Unix, Claude, also Claude
+- Interests: Backend systems, data-driven products, Cloud/IoT Infrastructure, AI agents, Deep/ML models
 
 <h3>📌Connect with me</h3>
 You can see my Portfolio <a href="jiangalan21.github.io">here</a>!</p>
